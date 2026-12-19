@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hermes 助手 · 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 32px 20px 64px;
+    font: 16px/1.75 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #1b1d22; background: #fff;
+    max-width: 760px; margin-inline: auto;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .meta { color: #6b7280; font-size: 14px; margin-bottom: 28px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; padding-top: 6px; border-top: 1px solid #eef0f4; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 1.25em; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { border: 1px solid #e6e8ee; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f6f7fa; font-weight: 600; }
+  code { background: #f2f3f5; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  .note { background: #f6f7fa; border-left: 3px solid #4c8bf5; padding: 10px 14px; border-radius: 6px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e8ee; background: #16181d; }
+    h2 { border-top-color: #2a2e37; }
+    th { background: #1e2127; }
+    th, td { border-color: #2a2e37; }
+    code { background: #22262e; }
+    .note { background: #1e2127; }
+  }
+</style>
+</head>
+<body>
+<h1>Hermes 助手 隐私政策</h1>
+<div class="meta">最后更新：2026 年 12 月 19 日　·　适用应用：Hermes 助手（com.hermes.nasassistant）</div>
+
+<p class="note">本应用是一个连接用户自建 hermes 服务的客户端工具，<strong>不提供账号体系，也不收集用户个人信息</strong>。</p>
+
+<h2>一、我们不收集什么</h2>
+<ul>
+  <li>不要求注册或登录，不收集姓名、手机号、邮箱、身份证等任何身份信息；</li>
+  <li>不含广告 SDK、统计 SDK、崩溃上报 SDK 等任何第三方组件；</li>
+  <li>不会把任何数据上传到开发者或第三方的服务器。</li>
+</ul>
+
+<h2>二、数据流向</h2>
+<p>本应用的全部网络请求，只发往<strong>用户在设置中自行填写的服务地址</strong>（通常是用户自己部署 hermes 的 NAS 或服务器）。对话内容、图片、文件仅在你的设备与你自己填写的服务之间传输；开发者无法访问、也不会接触这些内容。</p>
+
+<h2>三、本地保存的数据</h2>
+<p>为了正常使用，本应用会在你的设备本地保存以下内容，<strong>均不会上传</strong>：</p>
+<table>
+  <tr><th>内容</th><th>存放位置</th><th>用途</th></tr>
+  <tr><td>会话记录与消息</td><td>应用沙箱内的本地数据库</td><td>重启后恢复历史对话</td></tr>
+  <tr><td>服务地址、默认模型等设置</td><td>应用偏好设置</td><td>免去每次重新填写</td></tr>
+  <tr><td>API 密钥（Token）</td><td><strong>系统密钥库（Asset Store Kit）</strong></td><td>鉴权；不以明文形式存放在应用内</td></tr>
+</table>
+<p>你可以随时在应用内删除会话，或在系统设置中清除应用数据 / 卸载应用，以上数据即被删除。</p>
+
+<h2>四、申请的权限及用途</h2>
+<table>
+  <tr><th>权限</th><th>用途</th><th>是否可拒绝</th></tr>
+  <tr><td>麦克风</td><td>语音输入：把你说的话转成文字填入输入框</td><td>可以，拒绝后仅无法语音输入</td></tr>
+  <tr><td>相机</td><td>拍照后作为图片发送给对话</td><td>可以，仅在使用"拍照"时申请</td></tr>
+  <tr><td>图库 / 文件选择</td><td>选择图片或文本文件作为对话附件</td><td>可以，触发系统选择器，无需常驻权限</td></tr>
+</table>
+<p>本应用<strong>不申请</strong>通讯录、短信、通话记录、精确定位等与功能无关的权限。</p>
+
+<h2>五、数据共享</h2>
+<p>本应用不与任何第三方共享、转让或公开披露用户数据 —— 因为它本身不收集数据。</p>
+
+<h2>六、数据安全</h2>
+<ul>
+  <li>与服务端之间的通信建议使用 HTTPS（由用户自行配置的服务地址决定）；</li>
+  <li>API 密钥保存在系统密钥库中，应用不以明文形式记录；</li>
+  <li>应用内的诊断信息（供用户自查排错）不包含密钥明文。</li>
+</ul>
+
+<h2>七、未成年人保护</h2>
+<p>本应用是面向开发者的技术工具，不针对未成年人设计，也不收集未成年人个人信息。</p>
+
+<h2>八、政策更新</h2>
+<p>若本政策发生变更，我们会在本页面更新并修改"最后更新"日期。重大变更会在应用内提示。</p>
+
+<h2>九、联系我们</h2>
+<p>如对本隐私政策有疑问，请联系：<strong>sky.ace@qq.com</strong></p>
+</body>
+</html>
